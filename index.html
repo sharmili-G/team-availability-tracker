@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote Generator</title>
+</head>
+<body>
+
+    <h1>Random Quote Generator</h1>
+
+    <h3>{{ quote }}</h3>
+    <p>- {{ author }}</p>
+
+    <a href="/">
+        <button>Generate New Quote</button>
+    </a>
+
+    <hr>
+
+    <h2>Quote History</h2>
+
+    <ul>
+        {% for q in history %}
+        <li>
+            "{{ q[0] }}" - {{ q[1] }}
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
